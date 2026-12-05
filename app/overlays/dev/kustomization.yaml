@@ -10,7 +10,7 @@ labels:
 # Demo 3 (Synced but Degraded): set newTag to a tag that doesn't exist, e.g. v9.9.9
 replicas:
   - name: demo-app
-    count: 6
+    count: 8
 images:
   - name: quay.io/brancz/prometheus-example-app
     newTag: v0.6.0
