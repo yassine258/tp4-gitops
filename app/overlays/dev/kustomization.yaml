@@ -13,4 +13,4 @@ replicas:
     count: 8
 images:
   - name: quay.io/brancz/prometheus-example-app
-    newTag: v9.9.9
+    newTag: v0.6.0
